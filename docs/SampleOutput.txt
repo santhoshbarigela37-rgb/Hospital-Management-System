@@ -1,0 +1,258 @@
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: ID: Name: Age: Illness: Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: ID: Name: Age: Illness: Error: Invalid or duplicate patient ID.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Patient ID: Patient 101 | Alex | Age: 25 | Fever
+Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: ID: Name: Specialization: Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Patient ID: Doctor ID: Date/time (yyyy-MM-dd HH:mm): Appointment 1 | Patient 101 | Doctor 201 | 2099-01-01T10:00
+Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Patient ID: Doctor ID: Date/time (yyyy-MM-dd HH:mm): Error: Appointment slot already booked.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Patient ID: Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Consulting: Patient 101 | Alex | Age: 25 | Fever
+Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Error: Queue is empty.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Patient ID: Consultation fee: Medicine fee: Test fee: Bill 1 | Patient 101 | Consultation: INR 500.00 | Medicine: INR 200.00 | Tests: INR 300.00 | Total: INR 1000.00
+Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Patients: 1 | Doctors: 1 | Appointments: 1 | Waiting: 0 | Bills: 1
+Total billed: INR 1000.00
+Operation completed.
+
+=== HOSPITAL MANAGEMENT SYSTEM ===
+1. Register patient
+2. Search patient
+3. Update patient
+4. Delete patient
+5. List patients
+6. Add doctor
+7. List doctors
+8. Delete doctor
+9. Book appointment
+10. Cancel appointment
+11. List appointments
+12. Join waiting queue
+13. Consult next patient
+14. Show waiting queue
+15. Generate bill
+16. List bills
+17. Dashboard
+0. Exit
+Choice: Goodbye!
